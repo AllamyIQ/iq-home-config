@@ -1,9 +1,9 @@
 {
   "announcement": "",
   "apiBaseUrl": "https://cinemana.shabakaty.cc/api/android/",
-  "latestVersionCode": 53,
-  "latestVersionName": "1.53.0",
+  "latestVersionCode": 54,
+  "latestVersionName": "1.54.0",
   "minSupportedVersionCode": 1,
-  "updateUrl": "https://github.com/AllamyIQ/iq-home-config/releases/download/v1.53.0/IQ-home-release.apk",
+  "updateUrl": "https://github.com/AllamyIQ/iq-home-config/releases/download/v1.54.0/IQ-home-release.apk",
   "forceUpdate": false
 }
